@@ -1,10 +1,17 @@
-# Hi, I'm Deepanshu Garkoti 👋
-
-### Aspiring GenAI Developer | AI/ML Engineer
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,50:123c69,100:00c6ff&text=DEEPANSHU%20GARKOTI&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=GENAI%20DEVELOPER%20%7C%20AI%2FML%20ENGINEER&descSize=17&descAlignY=58&animation=twinkling" width="100%" alt="Animated blue gradient profile banner" />
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=GenAI+Developer+%7C+AI%2FML+Engineer;Building+with+Python+%26+FastAPI;Exploring+LLMs+%26+RAG;Computer+Vision+%7C+Machine+Learning" alt="Animated typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=850&color=00C6FF&center=true&vCenter=true&width=780&lines=Turning+ideas+into+AI-powered+applications;Exploring+LLMs+%7C+RAG+%7C+Generative+AI;Building+with+Python+%7C+FastAPI;Computer+Vision+%7C+Machine+Learning" alt="Animated developer tagline" />
 </p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/deepanshugarkoti"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Deepanshu-tech7"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Deepanshu-tech7&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
+
 Building practical AI applications with Python, Machine Learning, Computer Vision, LLM concepts, RAG and FastAPI.
 
 📍 Uttarakhand, India
@@ -69,6 +76,14 @@ Created an Excel-based analysis of food delivery sales data.
 Dr. A.P.J. Abdul Kalam Institute of Technology, Tanakpur  
 Graduated: July 2026
 
+
+## GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Deepanshu-tech7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00c6ff&icon_color=00c6ff" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deepanshu-tech7&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00c6ff" alt="Top languages" />
+</p>
+
 ## Connect With Me
 - [LinkedIn](https://www.linkedin.com/in/deepanshugarkoti)
 - [GitHub](https://github.com/Deepanshu-tech7)
@@ -76,3 +91,7 @@ Graduated: July 2026
 
 ---
 *Always learning, building and exploring the possibilities of AI.*
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:123c69,100:0d1117&height=110&section=footer" width="100%" alt="Blue wave footer" />
+</p>
