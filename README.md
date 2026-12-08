@@ -1,6 +1,10 @@
 # Hi, I'm Deepanshu Garkoti 👋
 
 ### Aspiring GenAI Developer | AI/ML Engineer
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=GenAI+Developer+%7C+AI%2FML+Engineer;Building+with+Python+%26+FastAPI;Exploring+LLMs+%26+RAG;Computer+Vision+%7C+Machine+Learning" alt="Animated typing introduction" />
+</p>
 Building practical AI applications with Python, Machine Learning, Computer Vision, LLM concepts, RAG and FastAPI.
 
 📍 Uttarakhand, India
